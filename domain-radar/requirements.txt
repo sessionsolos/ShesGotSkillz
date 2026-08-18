@@ -1,0 +1,9 @@
+# Claude valuation calls. Replaces the Perplexity-era curl subprocess.
+anthropic>=0.69,<1.0
+
+# RDAP over HTTPS.
+requests>=2.31
+
+# WHOIS fallback for TLDs whose RDAP is absent or unreliable (see
+# WHOIS_ONLY_TLDS in src/rdap.py). Needs a `whois` binary on PATH.
+python-whois>=0.9.4

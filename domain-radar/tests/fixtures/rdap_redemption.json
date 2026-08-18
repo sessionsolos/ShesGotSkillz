@@ -1,0 +1,8 @@
+{
+  "objectClassName": "domain",
+  "ldhName": "RXBOT.IO",
+  "status": ["redemptionPeriod"],
+  "events": [
+    {"eventAction": "expiration", "eventDate": "2026-07-30T00:00:00Z"}
+  ]
+}

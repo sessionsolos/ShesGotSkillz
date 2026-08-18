@@ -1,0 +1,10 @@
+{
+  "objectClassName": "domain",
+  "ldhName": "ORBIT.CO",
+  "status": ["ok"],
+  "events": [
+    {"eventAction": "registration", "eventDate": "2014-08-30T00:00:00Z"},
+    {"eventAction": "expiration", "eventDate": "2026-08-30T00:00:00Z"}
+  ],
+  "entities": [{"roles": ["registrar"], "handle": "1068"}]
+}

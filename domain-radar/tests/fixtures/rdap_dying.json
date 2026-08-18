@@ -1,0 +1,16 @@
+{
+  "objectClassName": "domain",
+  "ldhName": "LOFT.APP",
+  "status": ["pending delete", "server hold"],
+  "events": [
+    {"eventAction": "registration", "eventDate": "2019-03-02T11:20:00Z"},
+    {"eventAction": "expiration", "eventDate": "2026-05-02T11:20:00Z"}
+  ],
+  "entities": [
+    {
+      "roles": ["registrar"],
+      "vcardArray": ["vcard", [["version", {}, "text", "4.0"], ["fn", {}, "text", "Google LLC"]]]
+    }
+  ],
+  "nameservers": []
+}

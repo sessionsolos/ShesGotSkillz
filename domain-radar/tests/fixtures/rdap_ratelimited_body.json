@@ -1,0 +1,5 @@
+{
+  "errorCode": 429,
+  "title": "Too many requests",
+  "description": ["Rate limit exceeded."]
+}

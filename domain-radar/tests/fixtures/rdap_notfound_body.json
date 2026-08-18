@@ -1,0 +1,5 @@
+{
+  "errorCode": 404,
+  "title": "Domain not found",
+  "description": ["The domain you requested does not exist in the registry."]
+}

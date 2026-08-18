@@ -1,0 +1,11 @@
+# The watchlist and its valuations are the alpha. Keep them off GitHub.
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

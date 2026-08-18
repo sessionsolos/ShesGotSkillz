@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "publication": "2026-08-01T00:00:00Z",
+  "services": [
+    [["com", "net"], ["https://rdap.verisign.com/com/v1/"]],
+    [["io"], ["https://rdap.nic.io/"]],
+    [["app", "dev"], ["https://www.registry.google/rdap/"]],
+    [["legacy"], ["http://rdap.example-legacy.test/"]]
+  ]
+}
